@@ -1,0 +1,451 @@
+:root {
+    --font : 1.2rem;
+}
+*{
+    margin: 0;
+    padding: 0%;
+}
+html,body{
+    height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: white;
+    padding: 5px 15px;
+}
+
+main{
+    height: 100vh;
+    width: 100%;
+    background-color: transparent;
+}
+
+nav{
+    height: 4rem;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: var(--font);
+}
+nav .left{
+    display: flex;
+    gap: 20px;
+}
+nav .left a{
+    text-decoration: none;
+    color: black;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+nav .left i{
+    color: black;
+    height: 5px;
+    width: 2%;
+    margin-left: 2px;
+}
+
+nav .right{
+    padding: 0px 30px;
+    display: flex;
+    gap: 20px;
+}
+nav .right button{
+    border-radius: 20px;
+    height: 40px;
+    width: 75px;
+    border: none;
+    font-weight: 750;
+}
+
+.section1 {
+    height: 70vh;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+.section1 h1{
+    font-size: 5rem;
+    text-align: center;
+    font-weight: 100;
+}
+.section1 p{
+    font-size: 1.5em;
+    text-align: center;
+}
+
+
+.bar {
+    height: 8vh;
+    width: 50%;
+    background-color: lightgray;
+    border-radius: 50px;
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 0 20PX;
+    gap: 18px;
+}
+.bar:hover {
+    background-color: white;
+}
+
+.bar  input{
+    width: 85em;
+    font-size: 1.2em;
+    border-radius: 3em;
+    background-color: lightgray;
+    border: none;
+}
+.bar  input:hover {
+    background-color: white;
+}
+
+.bar h2 {
+    display:flex ;
+    margin-top: 15px;
+    gap: 2px;
+}
+.bar .circle{
+    margin-top: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:75%;
+    width: 18%;
+    background-color: rgb(253, 8, 232);
+    border-radius: 50%;
+}
+
+.section1 #options{
+    height: 8vh;
+    background-color: transparent;
+    width: 60%;
+    display: flex;
+    align-items:   center ;
+    justify-content: space-around;
+}
+#options .option{
+    background-color: lightgray;
+    padding: 5px;
+    border-radius: 30px;
+}
+#options .option:hover{
+    background-color: transparent;
+}
+
+
+
+.section2 {
+    width: 100%;
+    background-color: transparent;
+}
+.section2 nav2 {
+    background-color: transparent;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px;
+
+}
+.section2 nav2 .middle{
+    width: 70%;
+    display: flex;
+    gap: 3%;
+    font-size: .8rem;
+}
+
+.section2 nav2 .left{
+    background-color: rgb(214, 234, 252);
+    height: 33%;
+    width: 6em;
+    font-size: 1.2em;
+    font-weight: 500;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 10px;
+    border-radius: 40px;
+}
+.section2 nav2 .right{
+    background-color: rgb(214, 234, 252);
+    height: 33%;
+    font-weight: 200;
+    display: flex;
+    font-size: 1.2em;
+    text-align: center;
+    justify-content: center;
+    padding: 9px;
+    padding: 9px 10px;
+    border-radius: 40px;
+}
+
+.hero{
+    display: grid;
+    grid-template-columns: repeat(4,22em);
+    grid-template-rows: repeat(3,20em);
+    grid-template-areas: 
+    "top-l1 top-l2 top-r1 top-r2"
+    "mid-l1 mid-l2 mid-r1 mid-r2"
+    "btm-l1 btm-l2 btm-r1 btm-r2";
+    gap: 10px;
+    padding: 0px 0px 20px 20px;
+}
+.hero img{
+    height: 85%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.top-l1{
+    background-color: transparent;
+    grid-area: top-l1;
+    border: 2px solid white;
+    border-radius: 25px;
+    position: relative;
+}
+.content{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    height: 15%;
+}
+.content img{
+    width: 2em;
+    height: 2em;
+    background-color: rgb(157, 156, 156);
+}
+.content span{
+    background-color: rgb(120, 118, 118);
+    color: white;
+    font-weight: 100;
+    padding: .1em;
+}
+
+.top-l1,
+.top-l2,
+.top-r1,
+.top-r2,
+.mid-l1,
+.mid-l2,
+.mid-r1,
+.mid-r2,
+.btm-l1,
+.btm-l2,
+.btm-r1,
+.btm-r2{
+    position: relative;
+    overflow: hidden;
+}
+
+.hover{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: start;
+    gap: 1em;
+    align-items: center;
+    position: absolute;
+    left: 0;
+
+    height: 8em;
+    font-size: 1.8em;
+    bottom: -100px;
+    color: white;
+    background: linear-gradient(transparent, black);
+    transition: all 0.4s ease;
+    opacity: 0;
+}
+
+.top-l1:hover .hover,
+.top-l2:hover .hover,
+.top-r1:hover .hover,
+.top-r2:hover .hover,
+.mid-l1:hover .hover,
+.mid-l2:hover .hover,
+.mid-r1:hover .hover,
+.mid-r2:hover .hover,
+.btm-l1:hover .hover,
+.btm-l2:hover .hover,
+.btm-r1:hover .hover,
+.btm-r2:hover .hover{
+    bottom: 0;
+    opacity: 1;
+}
+
+
+.top-l2{
+    background-color: p transparent;
+    grid-area: top-l2;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+
+.top-r1{
+    background-color: b transparent;
+    grid-area: top-r1;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+
+.top-r2{
+    background-color: r transparent;
+    grid-area: top-r2;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+
+.mid-l1{
+    background-color: transparent;
+    grid-area: mid-l1;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+
+.mid-l2{
+    background-color: p transparent;
+    grid-area: mid-l2;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+
+.mid-r1{
+    background-color: b transparent;
+    grid-area: mid-r1;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+
+.mid-r2{
+    background-color: r transparent;
+    grid-area: mid-r2;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+
+.btm-l1{
+    background-color: transparent;
+    grid-area: btm-l1;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+
+.btm-l2{
+    background-color: p transparent;
+    grid-area: btm-l2;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+
+.btm-r1{
+    background-color: b transparent;
+    grid-area: btm-r1;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+
+.btm-r2{
+    background-color: r transparent;
+    grid-area: btm-r2;
+    border: 2px solid white;
+    border-radius: 25px;
+}
+
+
+
+.lastsection{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 2px;
+}
+.lastsection button{
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1em;
+    border-radius: 30px;
+    width: 15em;
+    margin-top: 1%;
+}
+.lastsection .marquee{
+    width: 100%;
+    height: 9rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    overflow: hidden;
+}
+.marquee .inner{
+    display: flex;
+    gap: 20px;
+    animation-name: marquee ;
+    animation-duration: 10s ;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    
+}
+@keyframes marquee {
+    0%{
+        transform: translateX(0%);
+    }
+    100%{
+        transform: translateX(-100%);
+    }
+}
+
+.lastsection .links{
+    width: 85%;
+    display: flex;
+    align-items: center;
+    gap: 5em;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+.lastsection .links .foot{
+    display: flex;
+    gap: 29px;
+    font-size: .70em;
+}
+.lastsection .links .logo img{
+    height: 5em;
+}
+.lastsection .links .social {
+    display: flex;
+    gap: 15px;
+}
+.lastsection .links .social i{
+    font-size: 1.5em;
+}
+
+.lastsection .footer{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 10px 20px;
+    color: gray;
+}
+.lastsection .footer .left-f{
+    display: flex;
+    gap: 20px;
+    font-size: .8em;
+}
+.lastsection .footer .right-f{
+    display: flex;
+    gap: 20px;
+    font-size: .8em;
+}
+
+.ri-heart-fill:hover{
+    color: red;
+}
